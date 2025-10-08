@@ -1,0 +1,125 @@
+{
+  "$schema": "https://demotime.show/demo-time.schema.json",
+  "title": "Recipe Assistant MCP Demo",
+  "description": "A demonstration of multi-tool AI workflows using the Recipe Assistant MCP server. Shows how an AI chains multiple tools to solve a complex user request.",
+  "version": 2,
+  "demos": [
+    {
+      "title": "Introduction: Recipe Assistant Demo",
+      "description": "Display the opening slide introducing the multi-tool AI workflow demo.",
+      "steps": [
+        {
+          "action": "setTheme",
+          "theme": "Default Dark Modern"
+        },
+        {
+          "action": "openSlide",
+          "path": ".demo/slides/intro.md"
+        }
+      ]
+    },
+    {
+      "title": "Server: HTTP Transport Setup",
+      "description": "Show the clean MCP server setup with HTTP transport.",
+      "steps": [
+        {
+          "action": "open",
+          "path": "src/server.ts"
+        },
+        {
+          "action": "highlight",
+          "path": "src/server.ts",
+          "startPlaceholder": "// Create an MCP server",
+          "endPlaceholder": "registerTools(server);"
+        }
+      ]
+    },
+    {
+      "title": "Tool 1: Search Recipes",
+      "description": "Show the search_recipes tool",
+      "steps": [
+        {
+          "action": "open",
+          "path": "src/tools/index.ts"
+        },
+        {
+          "action": "highlight",
+          "path": "src/tools/index.ts",
+          "startPlaceholder": "// Recipe search tool",
+          "endPlaceholder": "// Get recipe details tool"
+        }
+      ]
+    },
+    {
+      "title": "Tool 2: Get Recipe Details",
+      "description": "Show the get_recipe_details tool",
+      "steps": [
+        {
+          "action": "highlight",
+          "path": "src/tools/index.ts",
+          "position": "40:70",
+          "highlightWholeLine": true
+        }
+      ]
+    },
+    {
+      "title": "Tool 3: Scale Recipe",
+      "description": "Show the scale_recipe tool with fraction parsing",
+      "steps": [
+        {
+          "action": "highlight",
+          "path": "src/tools/index.ts",
+          "position": "73:182",
+          "highlightWholeLine": true
+        }
+      ]
+    },
+    {
+      "title": "Tool 4: Convert Units",
+      "description": "Show the convert_units tool",
+      "steps": [
+        {
+          "action": "highlight",
+          "path": "src/tools/index.ts",
+          "position": "185:276",
+          "highlightWholeLine": true
+        }
+      ]
+    },
+    {
+      "title": "Tool 5: Create Shopping List",
+      "description": "Show the create_shopping_list tool",
+      "steps": [
+        {
+          "action": "highlight",
+          "path": "src/tools/index.ts",
+          "position": "279:353",
+          "highlightWholeLine": true
+        }
+      ]
+    },
+    {
+      "title": "Tool 6: Estimate Cost",
+      "description": "Show the estimate_cost tool",
+      "steps": [
+        {
+          "action": "highlight",
+          "path": "src/tools/index.ts",
+          "position": "356:407",
+          "highlightWholeLine": true
+        }
+      ]
+    },
+    {
+      "title": "Key Takeaways",
+      "description": "Summarize what makes this demo effective.",
+      "steps": [
+        {
+          "action": "openSlide",
+          "path": ".demo/slides/takeaways.md"
+        }
+      ]
+    }
+  ],
+  "timer": 20
+}
