@@ -9,10 +9,6 @@
       "description": "Display the opening slide introducing the multi-tool AI workflow demo.",
       "steps": [
         {
-          "action": "setTheme",
-          "theme": "Default Dark Modern"
-        },
-        {
           "action": "openSlide",
           "path": ".demo/slides/intro.md"
         }
@@ -35,6 +31,18 @@
       ]
     },
     {
+      "title": "Tool 2: Get Recipe Details",
+      "description": "Show the get_recipe_details tool",
+      "steps": [
+        {
+          "action": "highlight",
+          "path": "src/tools/index.ts",
+          "position": "40:70",
+          "highlightWholeLine": true
+        }
+      ]
+    },
+    {
       "title": "Tool 1: Search Recipes",
       "description": "Show the search_recipes tool",
       "steps": [
@@ -47,18 +55,6 @@
           "path": "src/tools/index.ts",
           "startPlaceholder": "// Recipe search tool",
           "endPlaceholder": "// Get recipe details tool"
-        }
-      ]
-    },
-    {
-      "title": "Tool 2: Get Recipe Details",
-      "description": "Show the get_recipe_details tool",
-      "steps": [
-        {
-          "action": "highlight",
-          "path": "src/tools/index.ts",
-          "position": "40:70",
-          "highlightWholeLine": true
         }
       ]
     },
